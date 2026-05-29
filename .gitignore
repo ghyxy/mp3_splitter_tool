@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+
+# Whisper / model caches
+model_cache/
+*.pt
+*.pth
+*.ckpt
+
+# Local media and generated outputs
+*.mp3
+*.wav
+*.m4a
+*.flac
+*_transcript.txt
+split_test_output/
+output/
+outputs/
+
+# Local app/runtime files
+*.lnk
+*.log
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
